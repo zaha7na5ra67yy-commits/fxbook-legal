@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FX BOOK — Privacy Policy</title>
+  <style>
+    :root { --blue:#1877F2; --cyan:#00B8F4; --bg:#F0F2F5; --text:#1C1E21; --muted:#65676B; --card:#FFFFFF; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { background:linear-gradient(135deg,var(--blue),var(--cyan)); color:#fff; padding:28px 16px; text-align:center; }
+    header h1 { margin:0; font-size:1.8rem; }
+    header p { margin:6px 0 0; opacity:.92; font-size:.95rem; }
+    main { max-width:820px; margin:24px auto; padding:0 16px 48px; }
+    .card { background:var(--card); border-radius:14px; padding:20px 22px; margin-bottom:14px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+    h2 { margin-top:0; font-size:1.12rem; color:var(--blue); }
+    nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:12px; }
+    nav a { color:#fff; background:rgba(255,255,255,.18); text-decoration:none; padding:6px 12px; border-radius:20px; font-size:.86rem; }
+    footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FX BOOK — Privacy Policy</h1>
+    <p>Effective Date: 2026 | Application ID: <code>com.aistudio.fxbook.kxpqrm</code></p>
+    <nav>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms</a>
+      <a href="community-guidelines.html">Community Guidelines</a>
+      <a href="delete-account.html">Delete Account</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h2>1. Data Controller &amp; Contact</h2>
+      <p>FX BOOK is a social networking Android application allowing users to create profiles, share text posts, photos, short video reels, 24-hour stories, react/comment, follow users, exchange private direct messages, and use an optional FX BOOK AI Studio assistant.</p>
+      <p><strong>Developer Contact Email:</strong> <a href="mailto:mdrimona73sandwip@gmail.com">mdrimona73sandwip@gmail.com</a></p>
+    </div>
+
+    <div class="card">
+      <h2>2. Information Collected</h2>
+      <ul>
+        <li><strong>Authentication &amp; Email:</strong> Google Sign-In via Android Credential Manager and Firebase Authentication provides your Google account UID, verified email address, and Google display name. Your email is stored in a restricted private Firestore document (<code>users/{uid}/private/account</code>) accessible only to you and verified moderation administrators.</li>
+        <li><strong>Public &amp; Optional Profile Details:</strong> Full name, unique <code>@username</code>, bio, optional profile picture &amp; cover photo, optional education/location/relationship fields, and optional external links (Telegram, YouTube, Instagram, Website) you explicitly save.</li>
+        <li><strong>User-Generated Content:</strong> Posts, captions, photos, video reels, 24-hour stories, reactions, comments/replies, follower connections, and saved post bookmarks.</li>
+        <li><strong>Private Messenger:</strong> One-to-one messages and shared chat images stored under Cloud Firestore conversations restricted strictly to the two chat participants.</li>
+        <li><strong>Safety &amp; Moderation Data:</strong> Reports submitted by users and blocked-user lists (<code>blockedUserIds</code>).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. FX BOOK AI Studio, App Check &amp; No Ads</h2>
+      <ul>
+        <li><strong>AI Studio (Firebase AI Logic / Gemini):</strong> When you voluntarily open FX BOOK AI Studio and send a prompt, that prompt is sent to Google Gemini via Firebase AI Logic strictly to generate your requested caption, reply, bio, or translation.</li>
+        <li><strong>Abuse Prevention:</strong> Firebase App Check protects backend resources against unauthorized API traffic.</li>
+        <li><strong>No Third-Party Ads &amp; No Data Sales:</strong> FX BOOK contains no advertising SDKs, performs no cross-app tracking, and does not sell or rent personal data.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Permissions &amp; Media Privacy</h2>
+      <p>FX BOOK requests only <code>android.permission.INTERNET</code>. Media uploads use the zero-permission Android System Photo Picker; broad device storage permissions (<code>READ_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>), camera, microphone, contacts, and background location are not requested.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Security &amp; Encryption</h2>
+      <p>All communication between FX BOOK and Firebase / Google Cloud services is encrypted in transit using TLS/HTTPS and encrypted at rest on Google Cloud infrastructure. Firestore Security Rules enforce ownership, participant-only Messenger reads, counter validation, and verified admin moderation checks.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. Data Retention &amp; Account Deletion</h2>
+      <p>Your profile and content are retained until you delete individual posts/messages or delete your account. You can permanently delete your FX BOOK account inside the app (<strong>Settings &amp; Privacy → Delete Account &amp; Data</strong>) or via our external deletion instructions at <a href="delete-account.html">delete-account.html</a>.</p>
+    </div>
+
+    <footer>FX BOOK • Support: <a href="mailto:mdrimona73sandwip@gmail.com">mdrimona73sandwip@gmail.com</a></footer>
+  </main>
+</body>
+</html>
